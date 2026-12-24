@@ -1,0 +1,6 @@
+{
+  "name": "Survive in the Maze",
+  "description": "เกมเขาวงกตพิกเซล RPG 50 ด่าน หลากหลายสภาพอากาศและประเทศ พร้อมสัตว์ร้าย บอส กับดัก สกิลอาชีพ และร้านค้าสกินเอฟเฟคสุดพรีเมี่ยม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
